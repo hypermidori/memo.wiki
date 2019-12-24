@@ -1,3 +1,3 @@
 Welcome to the memo wiki!
 - aaaa
-`comgooglemaps://`
+  <a href="myapp://simple/command">TEST Link</a>
